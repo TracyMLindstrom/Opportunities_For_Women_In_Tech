@@ -1,22 +1,38 @@
-## SCHOLARSHIPS FOR WOMEN IN TECH!
+# Scholarships and Grants
 
+## Jeannette Rankin National Scholar Grant
 
+Funding for women going to college later in life. It is not limited to tech, and it can go toward costs other than tuition.
 
-## 1. Generation Google Scholarship
+- **Who can apply:** Women 35 or older with financial need who are working toward a technical or vocational education, a first associate degree, or a first bachelor's degree at an accredited nonprofit US school
+- **Amount:** Up to $3,000 a year, renewable for up to five years
+- **Deadline:** February 12, 2027, including recommendation letters
+- **Link:** [National Scholar Grant](https://rankinfoundation.org/national-scholar-grant/)
 
+## Society of Women Engineers (SWE) Scholarships
 
-Generation Google Scholarship: for women in computer science was established to help aspiring students pursuing computer science degrees excel in technology and become leaders in the field. Selected students will receive $1,000 USD for the 2021-2022 school year. Generation Google Scholarship: for women in computer science will be awarded based on the strength of each candidate's commitment to diversity, equity, and inclusion, demonstrated leadership, and academic performance. The program is open to students who meet all the minimum qualifications and we strongly encourage women interested in computer science to apply.
+One application covers all of the headquarters scholarships you are eligible for.
 
-**Eligibility Criteria:**
+- **Who can apply:** Students in engineering, engineering technology, or computer science. A UX or design major may not qualify, so check first
+- **Current college and graduate students:** Open now. Closes February 1, 2027
+- **Incoming first-year students:** Opens February 8, 2027. Closes March 31, 2027
+- **Link:** [SWE Scholarships](https://swe.org/scholarships-overview/)
 
- -   Identify as female
--   Be currently enrolled as a full-time student for the 2021-2022 academic year
--   Be a 1st year or 2nd year student in a Bachelors program at an accredited university in one of the following Asia Pacific countries/regions:
-    -   India
-    -   Taiwan
-    -   Southeast Asia+ : Bangladesh, Brunei, Cambodia, Indonesia, Laos, Malaysia, Mongolia, Myanmar, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand and Vietnam
--   Be studying computer science, or a closely related technical field
--   Demonstrate a strong academic record
--   Exemplify leadership and demonstrate passion for improving representation of underrepresented groups in computer science and technology
+## AAUW Career Development Grants
 
-**For more details:** [GOOGLE Generation Scholarship](https://buildyourfuture.withgoogle.com/scholarships/generation-google-scholarship-apac/)
+Support for women building new skills through a certificate or training program.
+
+- **Who can apply:** Women who are US citizens or permanent residents, have at least an associate degree, and are enrolled in or accepted to an accredited or licensed certificate or training program in a field where women are underrepresented
+- **Does not cover:** Bachelor's, master's, or other degree programs
+- **Amount:** Up to $8,000
+- **Dates:** Opens January 27, 2027. Closes March 18, 2027. The program must start between July 1 and December 31, 2027
+- **Link:** [Career Development Grants](https://www.aauw.org/resources/programs/career-development-grants/)
+
+## P.E.O. Program for Continuing Education
+
+Need-based grants for women whose education was interrupted and who need to return to school to support themselves or their families. It is not limited to tech.
+
+- **Who can apply:** Women in the US and Canada completing a degree or certification that improves their job skills
+- **Amount:** Up to $4,000
+- **Dates:** None listed on the main page. Read the eligibility and application steps before you plan around it
+- **Link:** [Program for Continuing Education](https://www.peointernational.org/educational-support/program-for-continuing-education/)
